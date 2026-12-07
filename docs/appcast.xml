@@ -6,6 +6,13 @@
         <description>Most recent updates to Corvus Arcade.</description>
         <language>en</language>
         <item>
+            <title>Version 1.6.0</title>
+            <pubDate>Mon, 07 Dec 2026 17:31:57 +0000</pubDate>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li><b>More precise System Check</b>. See why Wine could not be used and what to do next.</li><li><b>Library opens while drives are checked</b>. A disconnected drive keeps its library entries.</li><li><b>Launch diagnosis by stage</b>. Copy the failed stage without personal paths.</li><li><b>Resume an installation</b>. Check storage first and reuse completed extraction.</li><li><b>Separate controller checks</b>. Check input in macOS, in Wine, and in the game.</li><li><b>Reversible launch recipe</b>. Preview and undo verified Overwatch arguments.</li><li><b>Recall for Overwatch</b>. Recall is currently available only for installed Overwatch. Switch to D3DMetal and select Launch to open Battle.net. Install Overwatch in this container and close Battle.net before switching back to Recall.</li></ul>]]></description>
+            <enclosure url="https://github.com/CorvusDevs/CorvusArcade/releases/download/v1.6.0/CorvusArcade-1.6.0.zip" sparkle:version="29" sparkle:shortVersionString="1.6.0" sparkle:edSignature="J5vaE0JS2hGcDYo6bS4OkiAMY3OOpyvX5O6GlZiZ6q69g7C6tKZXJhPn3bBzCVMUaq6KWne6Mn6nFnCf7aR3BA==" length="555022560" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.5.0</title>
             <pubDate>Mon, 12 Oct 2026 19:15:36 +0000</pubDate>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>

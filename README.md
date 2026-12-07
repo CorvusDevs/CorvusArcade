@@ -61,6 +61,7 @@ A game launcher that runs Windows games on Apple Silicon Macs, with no CrossOver
 
 ## Contents
 
+- [What's New in 1.6.0](#whats-new-in-160)
 - [Features](#features)
 - [Install](#install)
 - [What makes Corvus Arcade different](#what-makes-corvus-arcade-different)
@@ -68,6 +69,18 @@ A game launcher that runs Windows games on Apple Silicon Macs, with no CrossOver
 - [Built with](#built-with)
 - [Privacy](#privacy)
 - [More from CorvusDevs](#more-from-corvusdevs)
+
+## What's New in 1.6.0
+
+- **More precise System Check.** See why Wine could not be used and what to do next.
+- **Library opens while drives are checked.** A disconnected drive keeps its library entries.
+- **Launch diagnosis by stage.** Copy the failed stage without personal paths.
+- **Resume an installation.** Check storage first and reuse completed extraction.
+- **Separate controller checks.** Check input in macOS, in Wine, and in the game.
+- **Reversible launch recipe.** Preview and undo verified Overwatch arguments.
+- **Recall setup guidance.** If the container is missing Overwatch, choose **Use D3DMetal** and **Launch** to open Battle.net. Install Overwatch in that container, close Battle.net, then switch back to Recall.
+
+[Release notes and downloads on GitHub](https://github.com/CorvusDevs/CorvusArcade/releases/tag/v1.6.0)
 
 ## Features
 
@@ -111,11 +124,11 @@ Every release is signed with an Apple Developer ID and notarized by Apple.
 
 ## Recall for Overwatch
 
-Corvus Arcade 1.5.0 adds an experimental backend integrating [Recall 1.3.0](https://github.com/AsherJN/recall/releases/tag/v1.3.0), using runtime `phase2-20261007.3`. Recall combines Wine, Rosetta and DXMT's Direct3D 11 to Metal translation with Overwatch-specific graphics and launch improvements. Corvus keeps the existing game files and uses a separate Recall settings profile.
+Corvus Arcade 1.5.0 introduced an experimental backend integrating [Recall 1.3.0](https://github.com/AsherJN/recall/releases/tag/v1.3.0), using runtime `phase2-20261007.3`. Recall combines Wine, Rosetta and DXMT's Direct3D 11 to Metal translation with Overwatch-specific graphics and launch improvements. Corvus keeps the existing game files and uses a separate Recall settings profile.
 
 For an installed Overwatch game, **Recall is the first recommended backend after validation; D3DMetal is the safe second choice**. Switching remains your decision. Keep **DirectX 11** selected in Overwatch's Video settings. Recall requires Apple Silicon, Rosetta, an available Metal GPU and macOS 26.5 or later; 16 GB RAM is recommended upstream.
 
-In Overwatch's **Graphics** tab, choose Recall. Corvus discovers a compatible runtime already on your Mac and verifies its pinned manifest and files before importing it. If no verified runtime is found, open **Settings → Storage & Advanced** and import an existing compatible runtime folder. **This update does not bundle or download Recall's runtime.** See the [official Recall project](https://github.com/AsherJN/recall) for its distribution and requirements. The standard Corvus Wine runtime remains included and unchanged.
+Once Overwatch is installed, choose Recall in its **Graphics** tab. Corvus discovers a compatible runtime already on your Mac and verifies its pinned manifest and files before importing it. If no verified runtime is found, open **Settings → Storage & Advanced** and import an existing compatible runtime folder. **This update does not bundle or download Recall's runtime.** See the [official Recall project](https://github.com/AsherJN/recall) for its distribution and requirements. The standard Corvus Wine runtime remains included and unchanged.
 
 Recall options include Temporal MetalFX, sharpening, proxy detection and Game Mode bundle preparation where supported. **Your setting** shows the saved choice; **Last prepared** shows the previous profile configuration, rather than claiming a measured in-game effect. Check macOS separately to confirm Game Mode activation. Compatibility cautions remain visible, and complete inspected launch logs can be copied for troubleshooting.
 
